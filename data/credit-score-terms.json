@@ -1,0 +1,42 @@
+[
+  {
+    "term": "FICO Score",
+    "shortDefinition": "A family of scoring models commonly used in lending decisions.",
+    "creditPlainlyPath": "/credit-scores/fico-vs-vantagescore"
+  },
+  {
+    "term": "VantageScore",
+    "shortDefinition": "A scoring model family common in many consumer-facing apps.",
+    "creditPlainlyPath": "/credit-scores/fico-vs-vantagescore"
+  },
+  {
+    "term": "Utilization",
+    "shortDefinition": "Revolving balances compared with credit limits, often expressed as a ratio.",
+    "creditPlainlyPath": "/tools/credit-utilization-calculator"
+  },
+  {
+    "term": "Payment history",
+    "shortDefinition": "Record of on-time and late payments, heavily weighted in many models.",
+    "creditPlainlyPath": "/credit-scores/what-affects-credit-score"
+  },
+  {
+    "term": "Score range",
+    "shortDefinition": "The minimum and maximum values a model uses, plus band labels like fair or good.",
+    "creditPlainlyPath": "/credit-scores/credit-score-ranges"
+  },
+  {
+    "term": "Reason code",
+    "shortDefinition": "Factors a score provider lists as influences; wording varies by app.",
+    "creditPlainlyPath": "/resources/credit-score-terms-glossary"
+  },
+  {
+    "term": "Educational score",
+    "shortDefinition": "A score shown for learning that may differ from a lender pull.",
+    "creditPlainlyPath": "/credit-scores/check-credit-score"
+  },
+  {
+    "term": "Credit mix",
+    "shortDefinition": "Variety of account types on a report; usually a smaller factor.",
+    "creditPlainlyPath": "/credit-scores/what-affects-credit-score"
+  }
+]

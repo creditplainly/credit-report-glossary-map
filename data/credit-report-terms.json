@@ -1,0 +1,52 @@
+[
+  {
+    "term": "Tradeline",
+    "shortDefinition": "A single reported credit account and its history.",
+    "creditPlainlyPath": "/credit-reports/how-to-read-credit-report"
+  },
+  {
+    "term": "Hard inquiry",
+    "shortDefinition": "A credit file access often tied to an application for credit.",
+    "creditPlainlyPath": "/credit-scores/what-affects-credit-score"
+  },
+  {
+    "term": "Soft inquiry",
+    "shortDefinition": "A credit file access that may not affect scores the same way as a hard inquiry.",
+    "creditPlainlyPath": "/credit-scores/check-credit-score"
+  },
+  {
+    "term": "Charge-off",
+    "shortDefinition": "A status showing a lender wrote off a debt; the debt may still be owed.",
+    "creditPlainlyPath": "/credit-reports/common-credit-report-errors"
+  },
+  {
+    "term": "Collection account",
+    "shortDefinition": "A tradeline for debt handled by or sold to a collection agency.",
+    "creditPlainlyPath": "/credit-report-disputes/dispute-collections"
+  },
+  {
+    "term": "Credit limit",
+    "shortDefinition": "The maximum revolving balance a creditor reports for an account.",
+    "creditPlainlyPath": "/resources/credit-report-terms-glossary"
+  },
+  {
+    "term": "Payment history grid",
+    "shortDefinition": "Month-by-month record of whether payments were on time or late.",
+    "creditPlainlyPath": "/resources/credit-report-terms-glossary"
+  },
+  {
+    "term": "Furnisher",
+    "shortDefinition": "The company that provides account data to a consumer reporting company.",
+    "creditPlainlyPath": "/credit-report-disputes/how-to-dispute-credit-report-errors"
+  },
+  {
+    "term": "Consumer reporting company",
+    "shortDefinition": "A credit bureau that assembles and sells consumer report files.",
+    "creditPlainlyPath": "/credit-reports/three-major-credit-bureaus"
+  },
+  {
+    "term": "Dispute investigation",
+    "shortDefinition": "The process a bureau uses to review challenged information.",
+    "creditPlainlyPath": "/credit-report-disputes/how-to-dispute-credit-report-errors"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "description": "Maps glossary themes to primary Credit Plainly guides (paths only; prepend https://www.creditplainly.com).",
+  "maps": [
+    {
+      "theme": "reading_reports",
+      "paths": [
+        "/credit-reports/how-to-read-credit-report",
+        "/resources/credit-report-terms-glossary"
+      ]
+    },
+    {
+      "theme": "errors_and_disputes",
+      "paths": [
+        "/credit-reports/common-credit-report-errors",
+        "/resources/credit-report-error-checklist",
+        "/credit-report-disputes/how-to-dispute-credit-report-errors"
+      ]
+    },
+    {
+      "theme": "scores_and_models",
+      "paths": [
+        "/credit-reports/credit-report-vs-credit-score",
+        "/credit-scores/fico-vs-vantagescore",
+        "/resources/credit-score-terms-glossary"
+      ]
+    },
+    {
+      "theme": "collections_and_lates",
+      "paths": [
+        "/credit-report-disputes/dispute-collections",
+        "/credit-report-disputes/dispute-late-payments"
+      ]
+    }
+  ],
+  "relatedRepos": [
+    "https://github.com/creditplainly/credit-plainly-resources",
+    "https://github.com/creditplainly/credit-report-dispute-starter-kit",
+    "https://github.com/creditplainly/credit-score-learning-path"
+  ]
+}
